@@ -1,0 +1,11 @@
+valid: 200 {'model_version': 'v1', 'predicted_price_inr': 87754}
+missing field: 400 {'error': 'missing field: engine_cc'}
+non numeric: 400 {'error': 'km_driven must be a number'}
+age out of range: 400 {'error': 'age_years must be between 0 and 30'}
+negative km: 400 {'error': 'km_driven cannot be negative'}
+not json: 400 {'error': 'invalid json body'}
+batch: 200 {'model_version': 'v1', 'predictions': [87754, 128768, 45413]}
+singles: [87754, 128768, 45413]
+batch empty: 400 {'error': 'list cannot be empty'}
+batch too large: 400 {'error': 'maximum 100 items allowed'}
+all tests passed
